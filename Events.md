@@ -32,6 +32,7 @@ The way to submit events to the system is by using `EventSystem.registerEntityEv
      };
 
 #Events
+These are the Events currently supported:
 
 ## collide_start
 * args[0]: Fixture (my fixture, the one I own)
