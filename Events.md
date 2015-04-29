@@ -2,19 +2,34 @@ Welcome to the ColonyGame wiki!
 # Event System
 Events are handled by the EventSystem class and are executed through anonymous functions (Consumer class).
 There are currently two types of events:
-- **Game events**, not tied to an Entity but rather to some event that happened globablly.
+- **Game events**, not tied to an Entity but rather to some event that happened globally.
 - **Entity events**, tied to an Entity.
 
 ##### Game Events
-Some examples of game events are loading a screen (main menu, world screen), the map finished generating, creating an Entity, destroying an Entity.
+Game events are events that are not tied to an entity. For example, when an entity is created, an Event is fired with the name `"entity_created"`. These events are fired using `EventSystem.notifyGameEvent(String eventName, Object... args)` which will in turn execute any registered events that are tied to that game event. To register an event, use `EventSystem.registerGameEvent(String eventName, Consumer<Object[]> function)`. Here is an example of how to register and notify a game event:
+
+######register
+    
+    EventSystem.registerGameEvent("entity_created", args -> {
+        Entity ent = (Entity)args[0];
+        //Do something with the Entity
+        ent.name = "I was changed!";
+    });
+
+######notify
+
+    EventSystem.notifyGameEvent("entity_created", entityCreated);
 
 ##### Entity Events
 An Entity event is tied to an Entity. The Entity is represented by a unique ID and is placed in the Event System using the unique ID. When an Entity event is called, the Entity's ID is referenced and used to fire the event using `EventSystem.notifyEntityEvent(Entity entity, String eventName, Object... args)`. The Object... args allows any number of Object arguments to be used. For instance, `EventSystem.notifyEntityEvent(entity, "damage", damagingEntity, damageAmount)` is used to tell the `entity` that is being damaged by `damagingEntity` for `damageAmount`.
 
-The way to submit events to the system is by using `EventSystem.registerEntityEvent(Entity entity, String eventName, Consumer<Object[]> function)`. The `Consumer<Object[]> function` structure will have a structure such as 
-`function = args -> {
-    Entity ent = args
-}
+The way to submit events to the system is by using `EventSystem.registerEntityEvent(Entity entity, String eventName, Consumer<Object[]> function)`. The `Consumer<Object[]> function` will have a structure such as 
+
+     Consumer<Object[]> function = args -> {
+         Entity ent = (Entity)args[0];
+         float damage = (float)args[1];
+         //Do something here...
+     };
 
 #Events
 
