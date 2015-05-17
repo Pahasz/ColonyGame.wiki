@@ -2,22 +2,25 @@ Welcome to the ColonyGame wiki!
 
 #QuickView
 ###Entity Events
--collide_start
--collide_end
--damage
+
+- collide_start
+- collide_end
+- damage
 
 ###Game Events
--entity_created
+
+- entity_created
 
 ###Entity tags
--colonist
--animal
--boss
--alive
--resource
--humanoid
--projectile
--building
+
+- colonist
+- animal
+- boss
+- alive
+- resource
+- humanoid
+- projectile
+- building
 
 # Event System
 Events are handled by the EventSystem class and are executed through anonymous functions (Consumer class).
