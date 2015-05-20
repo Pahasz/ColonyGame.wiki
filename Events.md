@@ -5,6 +5,7 @@ Welcome to the ColonyGame wiki!
 - "collide_start"
 - "collide_end"
 - "damage"
+- "attacking_group"
 
 ###Game Events
 - "entity_created"
