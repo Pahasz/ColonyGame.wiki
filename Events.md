@@ -11,7 +11,7 @@ Welcome to the ColonyGame wiki!
 - "entity_created"
 
 ###Tags
-####Entity tags
+#####Entity tags
 - "colonist"
 - "animal"
 - "boss"
@@ -20,7 +20,7 @@ Welcome to the ColonyGame wiki!
 - "humanoid"
 - "projectile"
 - "building"
-####ColliderInfo tags
+#####ColliderInfo tags
 - "entity"
 - "attack_sensor"
 
