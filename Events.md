@@ -20,6 +20,7 @@ Welcome to the ColonyGame wiki!
 - "humanoid"
 - "projectile"
 - "building"
+
 #####ColliderInfo tags
 - "entity"
 - "attack_sensor"
