@@ -10,7 +10,8 @@ Welcome to the ColonyGame wiki!
 ###Game Events
 - "entity_created"
 
-###Entity tags
+###Tags
+####Entity tags
 - "colonist"
 - "animal"
 - "boss"
@@ -19,6 +20,9 @@ Welcome to the ColonyGame wiki!
 - "humanoid"
 - "projectile"
 - "building"
+####ColliderInfo tags
+- "entity"
+- "attack_sensor"
 
 # Event System
 Events are handled by the EventSystem class and are executed through anonymous functions (Consumer class).
