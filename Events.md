@@ -6,6 +6,8 @@ Welcome to the ColonyGame wiki!
 - "collide_end"
 - "damage"
 - "attacking_group"
+- "added_item"
+- "removed_item"
 
 ###Game Events
 - "entity_created"
@@ -74,3 +76,11 @@ These are the events currently supported:
 ## damage
 * args[0]: Entity (The Entity that applied damage to me. This could be a bullet/weapon/Entity melee)
 * args[1]: float(The amount of damage that the other Entity is trying to apply to me!)
+
+## added_item
+* args[0]: JsonItem (The item definition from Json that was added to the inventory.)
+* args[1]: integer (The amount of the item that was added to the inventory.)
+
+## removed_item
+* args[0]: JsonItem (The item definition from Json that was removed from the inventory.)
+* args[1]: integer (The amount of the item that was removed from the inventory.)
