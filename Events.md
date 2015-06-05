@@ -23,6 +23,10 @@ Welcome to the ColonyGame wiki!
 - "projectile"
 - "building"
 
+##### Building tags
+- "main" for the main colony building.
+- "equipment" for equipment sheds.
+
 #####ColliderInfo tags
 - "entity"
 - "attack_sensor"
