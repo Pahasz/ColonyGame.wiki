@@ -22,6 +22,7 @@ Welcome to the ColonyGame wiki!
 - "humanoid"
 - "projectile"
 - "building"
+- "selectable"
 
 ##### Building tags
 - "main" for the main colony building.
