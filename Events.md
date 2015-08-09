@@ -23,10 +23,9 @@ Welcome to the ColonyGame wiki!
 - "projectile"
 - "building"
 - "selectable"
-
-##### Building tags
-- "main" for the main colony building.
-- "equipment" for equipment sheds.
+- "main" (used for the main building of the colony)
+- "storage" (used for indicating that a building is general storage)
+- "equipment" (used for indicating a storage specifically holds equipment)
 
 #####ColliderInfo tags
 - "entity"
