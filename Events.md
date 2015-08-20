@@ -88,3 +88,8 @@ These are the events currently supported:
 ## removed_item
 * args[0]: JsonItem (The item definition from Json that was removed from the inventory.)
 * args[1]: integer (The amount of the item that was removed from the inventory.)
+
+## crafting_job_switched
+* args[0]: String (Where it is coming from, ie: 'available'. All choices are 'available', 'inProgress', 'stalled')
+* args[1]: String (Where it is going, ie: 'inProgress')
+* args[2]: CraftingJob (The actual CraftingJob)
