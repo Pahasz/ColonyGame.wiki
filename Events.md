@@ -93,3 +93,14 @@ These are the events currently supported:
 * args[0]: String (Where it is coming from, ie: 'available'. All choices are 'available', 'inProgress', 'stalled')
 * args[1]: String (Where it is going, ie: 'inProgress')
 * args[2]: CraftingJob (The actual CraftingJob)
+
+## task_started
+* args[0]: Task (the task that was started)
+
+## component_created
+* args[0]: Class (The class of the Component)
+* args[1]: Component (The actual component)
+
+## component_started
+* args[0]: Class (The class of the Component)
+* args[1]: Component (The actual component)
